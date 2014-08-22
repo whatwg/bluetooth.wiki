@@ -1,8 +1,9 @@
 This page lists out various links related to Bluetooth.
 
-##Specification
+##Specification 
 
 1. [Adopted specifications](https://www.bluetooth.org/en-us/specification/adopted-specifications)
+- [Introduction to BLE](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction) by Adafruit
 
 ##Videos
 
