@@ -17,4 +17,5 @@ This page lists out various links related to Bluetooth.
 
 ##Devices to play with
 
-1. [TI Sensor tag](http://www.ti.com/ww/en/wireless_connectivity/sensortag/) and its [wiki](http://processors.wiki.ti.com/index.php/Bluetooth_SensorTag?INTC=SensorTag&HQS=sensortag-wiki) 
+* [TI Sensor tag](http://www.ti.com/ww/en/wireless_connectivity/sensortag/) and its [wiki](http://processors.wiki.ti.com/index.php/Bluetooth_SensorTag?INTC=SensorTag&HQS=sensortag-wiki) 
+- [Programmable BLE boards]( http://www.csr.com/products/technology/low-energy)
