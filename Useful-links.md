@@ -1,0 +1,19 @@
+This page lists out various links related to Bluetooth.
+
+##Specification
+
+1. [Adopted specifications](https://www.bluetooth.org/en-us/specification/adopted-specifications)
+
+##Videos
+
+1. Core BlueTooth in the list of [WWDC 2013](https://developer.apple.com/videos/wwdc/2013/) video
+
+##APIs on other platforms
+
+1. [iOS and OS X](https://developer.apple.com/bluetooth/)
+- [Android](http://developer.android.com/guide/topics/connectivity/bluetooth.html)
+- [Chrome [packaged apps](https://developer.chrome.com/apps/bluetoothLowEnergy)
+
+##Devices to play with
+
+1. [TI Sensor tag](http://www.ti.com/ww/en/wireless_connectivity/sensortag/) and its [wiki](http://processors.wiki.ti.com/index.php/Bluetooth_SensorTag?INTC=SensorTag&HQS=sensortag-wiki) 
