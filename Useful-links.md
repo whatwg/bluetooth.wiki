@@ -14,6 +14,7 @@ This page lists out various links related to Bluetooth.
 1. [iOS and OS X](https://developer.apple.com/bluetooth/)
 - [Android](http://developer.android.com/guide/topics/connectivity/bluetooth.html)
 - [Chrome packaged apps](https://developer.chrome.com/apps/bluetoothLowEnergy)
+- [Firefox OS](https://wiki.mozilla.org/B2G/Bluetooth/WebBluetooth-v2)
 
 ##Devices to play with
 
