@@ -20,4 +20,4 @@ This page lists out various links related to Bluetooth.
 
 * [TI Sensor tag](http://www.ti.com/ww/en/wireless_connectivity/sensortag/) and its [wiki](http://processors.wiki.ti.com/index.php/Bluetooth_SensorTag?INTC=SensorTag&HQS=sensortag-wiki) 
 - [Programmable BLE boards]( http://www.csr.com/products/technology/low-energy)
-- [RFDuino](https://www.sparkfun.com/products/13208) and related [shields](https://www.sparkfun.com/search/results?term=rfduino)
+- [RFDuino and related shields](http://www.rfduino.com/shop/index.html). Also available from @sparkfun [here](https://www.sparkfun.com/search/results?term=rfduino)
